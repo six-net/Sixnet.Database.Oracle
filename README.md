@@ -1,6 +1,6 @@
 # Sixnet.Database.Oracle
 
-Provides access to Oracle databases based on the Sixnet development framework
+Provides access to Oracle databases based on the Sixnet development framework.[Docs](https://six-net.github.io/Sixnet.Docs)
 
 # Reporting issues and bugs
 

@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using Oracle.ManagedDataAccess.Client;
+using Sixnet.Development.Data;
 using Sixnet.Development.Data.Database;
 
 namespace Sixnet.Database.Oracle
@@ -7,12 +8,17 @@ namespace Sixnet.Database.Oracle
     /// <summary>
     /// Defines oracle bulk insertion options
     /// </summary>
-    public class OracleBulkInsertionOptions : IBulkInsertionOptions
+    public class SixnetOracleBulkInsertionOptions : ISixnetBulkInsertionOptions
     {
         /// <summary>
-        /// Indicates whether use transaction
+        /// Gets or sets the data operation options
         /// </summary>
-        public bool UseTransaction { get; set; }
+        public SixnetDataOperationOptions DataOperationOptions { get; set; }
+
+        /// <summary>
+        /// Gets or sets the bulk copy options
+        /// </summary>
+        public OracleBulkCopyOptions BulkCopyOptions { get; set; } = OracleBulkCopyOptions.Default;
 
         /// <summary>
         /// Gets or sets the column mapping

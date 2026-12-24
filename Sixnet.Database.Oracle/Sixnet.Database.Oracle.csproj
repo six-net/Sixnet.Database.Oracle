@@ -1,23 +1,31 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
-    <SignAssembly>true</SignAssembly>
-    <AssemblyOriginatorKeyFile>sixnet.snk</AssemblyOriginatorKeyFile>
-    <Version>3.1.0</Version>
-    <Authors>DingBin.Li</Authors>
-    <Company>EZNEW</Company>
-    <Copyright>Copyright © DingBin.Li</Copyright>
-    <Description>Provides access to Oracle databases based on the EZNEW development framework</Description>
-    <FileVersion>3.1.0.20</FileVersion>
-    <PackageProjectUrl>https://github.com/eznew-net</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/eznew-net/EZNEW.Data.Oracle</RepositoryUrl>
-    <PackageTags>.NET,EZNEW,Oracle</PackageTags>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFrameworks>net6.0;net8.0;net10.0</TargetFrameworks>
+		<SignAssembly>true</SignAssembly>
+		<AssemblyOriginatorKeyFile>sixnet.snk</AssemblyOriginatorKeyFile>
+		<Title>$(AssemblyName)</Title>
+		<Authors>DingBin.Li</Authors>
+		<Owners>DingBin.Li</Owners>
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/sixnet-net</PackageProjectUrl>
+		<Copyright>Copyright © DingBin.Li</Copyright>
+		<PackageTags>.NET;Sixnet;Oracle</PackageTags>
+		<Description>Provides access to Oracle databases based on the Sixnet development framework</Description>
+		<PackageIcon>nugeticon.png</PackageIcon>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+	</PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.120" />
-    <PackageReference Include="Sixnet" Version="2.0.0" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.26.200" />
+		<PackageReference Include="Sixnet" Version="3.0.0" />
+	</ItemGroup>
 
+	<ItemGroup>
+		<None Include="..\nugeticon.png">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
 </Project>
