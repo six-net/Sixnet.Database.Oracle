@@ -168,7 +168,7 @@ namespace Sixnet.Database.Oracle
             try
             {
                 var dataTable = command.DataTable;
-                SixnetDirectThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
+                SixnetThrower.ThrowArgNullIf(dataTable == null, nameof(SixnetBulkInsertDatabaseCommand.DataTable));
 
                 var oracleBulkInsertOptions = command.BulkInsertionOptions as SixnetOracleBulkInsertionOptions;
                 oracleBulkInsertOptions ??= new SixnetOracleBulkInsertionOptions();
